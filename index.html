@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureKey</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1> SecureKey</h1>
+        <p class="subtitle">
+            User-Controlled Message Encryption
+        </p>
+
+        <div class="card">
+
+            <h2>Encrypt Message</h2>
+
+            <textarea id="message" placeholder="Enter your message"></textarea>
+
+            <input type="password" id="key" placeholder="Enter secret key">
+
+            <button onclick="encryptMessage()">
+                Encrypt
+            </button>
+            <button onclick="copyEncrypted()">
+                Copy Encrypted Text
+            </button>
+            <button onclick="clearFields()">
+                Clear
+            </button>
+
+            <div class="output">
+                <h3>Encrypted Output:</h3>
+                <p id="encryptedOutput"></p>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Decrypt Message</h2>
+
+            <textarea id="encryptedMessage" placeholder="Paste encrypted message"></textarea>
+
+            <input type="password" id="decryptKey" placeholder="Enter secret key">
+
+            <button onclick="decryptMessage()">
+                Decrypt
+            </button>
+            <button onclick="clearFields()">
+                Clear
+            </button>
+
+            <div class="output">
+                <h3>Decrypted Output:</h3>
+                <p id="decryptedOutput"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+<p class ="footer">
+    Built By : Vishu Sharma • SecureKey Prototype
+</p>
+
+<div class="about">
+    <p>
+        SecureKey encrypts messages before transmission,
+        your data - your rules.
+    </p>
+</div>
+
+</body>
+</html>
